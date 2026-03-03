@@ -1,0 +1,45 @@
+CREATE TABLE jenn_prueba.customer (
+    id_customer SERIAL PRIMARY KEY,
+    first_name VARCHAR(100)not null,
+    last_name VARCHAR(100),
+    email VARCHAR(100),
+    address VARCHAR(100) not null,
+    city VARCHAR(100) not null,
+    phone numeric (100) not null,
+  	fk_transaction integer not null references transaction (id_transaction) on delete cascade,
+);
+
+CREATE TABLE jenn_prueba.category (
+    id_category SERIAL PRIMARY KEY,
+    name_category VARCHAR(100) not null
+);
+
+CREATE TABLE jenn_prueba.supplier (
+    id_supplier SERIAL PRIMARY KEY,
+    name_supplier VARCHAR(100) not null,
+    email_supplier varchar(100) not null    
+);
+
+CREATE TABLE jenn_prueba.products (	
+    id_product SERIAL PRIMARY key not null, 
+    product_sku varchar (100),
+    name_produc VARCHAR(100),
+    unit_price int,  
+    id_supplier int not null references supplier (id_supplier) on delete cascade,
+    id_category int not null references category (id_category) on delete cascade
+);
+
+CREATE TABLE jenn_prueba.transaction (
+    id_transaction SERIAL PRIMARY KEY,
+    date_transaction date not null,
+    quantity int not null,  
+  	fk_customer integer not null references customer (id_customer) on delete cascade,
+  	fk_id_product integer not null references product (id_product) on delete cascade,
+  	total_value numeric not null 
+);
+
+
+select * from category;
+select * from supplier;
+select * from products;
+

@@ -1,0 +1,22 @@
+id_product,name_product,unit_price,id_supplier,id_category
+BTR-IMU-002,Batidora Inmersion,120000,1,4
+CBL-HDMI-003,Cable HDMI 2.0 3m,35000,2,1
+CFT-OST-001,Cafetera Oster 12 Tazas,180000,1,4
+CHR-ERG-005,Silla Ergonomica Office,450000,3,3
+CS-TAB-009,Funda iPad Air,90000,4,1
+DSK-STD-100,Escritorio Estandar Blanco,320000,3,3
+HDP-SNY-005,Audifonos Sony WH-1000,1200000,5,1
+KBD-MEC-002,Teclado Mecanico Redragon,250000,6,1
+LMP-LED-001,Lampara LED Escritorio,80000,7,3
+LPT-HP-001,Laptop HP Pavilion 15,3500000,8,2
+MIC-SHR-058,Microfono Shure SM58,450000,5,2
+MON-SAM-24,Monitor Samsung 24,600000,8,2
+MSE-LOG-001,Mouse Logitech G203,120000,4,1
+PPR-RSM-500,Resma Papel Carta 500,25000,9,5
+PRT-EPS-004,Impresora Epson EcoTank,950000,10,2
+MON-LG-27,Monitor LG 27 UltraGear,1100000,8,2
+MKR-SHR-012,Marcadores Sharpie x12,35000,9,5
+SF-LIV-002,Sofa Cama Gris,1500000,3,3
+SPK-JBL-005,Parlante JBL Flip 6,550000,5,2
+TAB-APP-009,iPad Air 64GB,2800000,8,2
+USB-KIN-64,USB Kingston 64GB,45000,4,1
